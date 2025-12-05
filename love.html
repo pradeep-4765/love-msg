@@ -1,0 +1,262 @@
+<!-- 
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Love, From Miles Away 💖</title>
+    <style>
+        body{
+            background: linear-gradient(135deg, #ff9ecb, #ffd6e8);
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        .container{
+            background: white;
+            width: 550px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 0 25px rgba(255, 0, 153, 0.3);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        h1{
+            color: #ff007f;
+            font-size: 32px;
+        }
+
+        p{
+            font-size: 18px;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .btn{
+            padding: 12px 25px;
+            background: #ff0066;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px;
+            transition: 0.3s;
+        }
+
+        .btn:hover{
+            background: #cc0055;
+        }
+
+        @keyframes fadeIn{
+            from{ opacity: 0; transform: scale(0.95); }
+            to{ opacity: 1; transform: scale(1); }
+        }
+
+        #yesBtn{
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%{ transform: scale(1); }
+            50%{ transform: scale(1.1); }
+            100%{ transform: scale(1); }
+        }
+
+        #noBtn{
+            position: relative;
+        }
+
+        #message{
+            margin-top: 20px;
+            font-size: 20px;
+            color: #ff0066;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Hey Gundi 🤭</h1>
+
+        <p>
+            Even though we are miles apart,<br>
+            your presence never leaves my heart.  
+            Distance can’t stop me from loving you—  
+            it only makes my love stronger every single day.  
+        </p>
+
+        <p>
+            I miss your smile, your laugh, your energy…  
+            but I adore how even your messages  
+            can make my whole day better 🌍💖.
+        </p>
+
+        <p style="font-size:20px; color:#ff007f; margin-top:15px;">
+           One day, this distance will be a memory…  
+           and I’ll finally get to hold you for real.  
+        </p>
+
+        <h2 style="color:#ff0066;">Until then… do you miss me too? 😳❤️</h2>
+
+        <button class="btn" id="yesBtn" onclick="showLove()">Yes, I miss you a lot 😘</button>
+        <button class="btn" id="noBtn" onmouseover="escapeButton()">No 😑</button>
+
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function showLove(){
+            document.getElementById("message").innerHTML = 
+            "Awwww! I knew it 😍❤️ Even from miles away, our hearts stay close.";
+        }
+
+        function escapeButton(){
+            let btn = document.getElementById("noBtn");
+            let x = Math.random() * 200 - 100;
+            let y = Math.random() * 200 - 100;
+            btn.style.transform = `translate(${x}px, ${y}px)`;
+        }
+    </script>
+
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Love, From Miles Away 💖</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body{
+            background: linear-gradient(135deg, #ff9ecb, #ffd6e8);
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container{
+            background: white;
+            max-width: 95%;
+            margin: auto;
+            padding: 20px;
+            border-radius: 22px;
+            box-shadow: 0 0 20px rgba(255, 0, 153, 0.3);
+            animation: fadeIn 1.3s ease-in-out;
+        }
+
+        h1{
+            color: #ff007f;
+            font-size: 26px;
+        }
+
+        p{
+            font-size: 16px;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .btn{
+            padding: 12px 20px;
+            background: #ff0066;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 15px;
+            margin: 10px;
+            width: 80%;
+            max-width: 250px;
+            transition: 0.3s;
+        }
+
+        .btn:hover{
+            background: #cc0055;
+        }
+
+        @keyframes fadeIn{
+            from{ opacity: 0; transform: scale(0.95); }
+            to{ opacity: 1; transform: scale(1); }
+        }
+
+        #yesBtn{
+            animation: heartbeat 1.5s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%{ transform: scale(1); }
+            50%{ transform: scale(1.1); }
+            100%{ transform: scale(1); }
+        }
+
+        #noBtn{
+            position: relative;
+        }
+
+        #message{
+            margin-top: 20px;
+            font-size: 18px;
+            color: #ff0066;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Hey Gundi 😁</h1>
+
+        <p>
+            Even though we are miles apart,<br>
+            your presence never leaves my heart.  
+            Distance can’t stop me from loving you—  
+            it only makes my love stronger every single day.  
+        </p>
+
+        <p>
+            I miss your smile, your laugh, your energy…  
+            but I adore how even your messages  
+            can make my whole day better 🌍💖.
+        </p>
+
+        <p style="font-size:18px; color:#ff007f; margin-top:15px;">
+           One day, this distance will be a memory…  
+           and I’ll finally get to hold you for real.  
+        </p>
+
+        <h2 style="color:#ff0066; font-size:22px;">
+            Until then… do you miss me too? 😳❤️
+        </h2>
+
+        <button class="btn" id="yesBtn" onclick="showLove()">Yes 😘</button>
+        <button class="btn" id="noBtn" onmouseover="escapeButton()">No 😑</button>
+
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function showLove(){
+            document.getElementById("message").innerHTML = 
+            "Awwww! I knew it 😍❤️ Even from miles away, our hearts stay close.";
+        }
+
+        function escapeButton(){
+            let btn = document.getElementById("noBtn");
+            let x = Math.random() * 120 - 60;
+            let y = Math.random() * 120 - 60;
+            btn.style.transform = `translate(${x}px, ${y}px)`;
+        }
+    </script>
+
+</body>
+</html>
